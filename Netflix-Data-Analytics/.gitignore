@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+data/processed/*.csv
+database/*.db
+reports/sql_results/
+reports/descriptive_statistics.csv
+reports/movie_correlation.csv
+reports/data_quality_report.md
+reports/business_insights.md
+.env

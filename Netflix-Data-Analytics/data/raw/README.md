@@ -1,0 +1,1 @@
+The original Kaggle CSV is bundled. To restore it, download the dataset archive at https://www.kaggle.com/datasets/shivamb/netflix-shows and extract netflix_titles.csv here. See ../SOURCE.md for provenance and the declared CC0 license.
